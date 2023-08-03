@@ -11,3 +11,7 @@ Secure Data Storage: Expense Tracker ensures the security and privacy of user da
 User Error: Mistakes in manually inputting expenses or transactions could lead to inaccuracies in your financial records and budgeting.
 Data Breaches: In connection with the first point, if the expense manager app's servers are compromised in a data breach, your financial data could be exposed, leading to potential identity theft or fraud.
 
+
+![Flowchart](https://github.com/benard19/Expense-Manager-App/assets/125881261/7db17f18-00c8-4057-8fed-66543b123813)
+
+
